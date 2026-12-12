@@ -10,7 +10,44 @@ ipykernel
 beautifulsoup4
 requests
 ollama
+
+
+litellm
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Model Integrations
 langchain-openai
 langchain-ollama
 langchain-openrouter
-litellm
+langchain-google-genai
+langchain-anthropic
+langchain-groq
+langchain-huggingface
+
+# Agentic AI
+langgraph
+langsmith
+langchain-mcp-adapters
+mcp
+
+# RAG and Vector Databases
+chromadb
+langchain-chroma
+faiss-cpu
+sentence-transformers
+
+# Document Processing
+pypdf
+tiktoken
+
+# Structured Output
+pydantic
+
+# Search Tools
+ddgs
+langchain-tavily
